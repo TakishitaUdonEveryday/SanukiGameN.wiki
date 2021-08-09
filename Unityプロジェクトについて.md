@@ -12,6 +12,7 @@ Windows上で開発するなばら、**Android**を選んでください。
 
 　
 
+----
 # フォルダ構成
 
 * Assets/ARHyakkiYako/D2Model  
@@ -30,7 +31,7 @@ Windows上で開発するなばら、**Android**を選んでください。
   * 穴吹コンピュータカレッジから引継ぎ後に記載したソースコードなど
 
 　
-
+----
 # シーン構成
 
 ![scenes](https://user-images.githubusercontent.com/83891506/128677907-24a3f41a-8b00-4434-b4e3-94634b2ef8b1.png)

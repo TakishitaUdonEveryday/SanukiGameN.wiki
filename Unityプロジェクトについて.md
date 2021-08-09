@@ -26,6 +26,9 @@ Windows上で開発するなばら、**Android**を選んでください。
 * Assets/ARHyakkiYako/Script
   * 穴吹コンピュータカレッジで書かれたソースコード
 
+* Assets/Udon
+  * 穴吹コンピュータカレッジから引継ぎ後に記載したソースコードなど
+
 　
 
 ## シーン構成

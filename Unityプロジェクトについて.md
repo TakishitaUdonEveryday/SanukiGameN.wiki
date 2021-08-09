@@ -1,4 +1,4 @@
-## 構成
+# 構成
 
 * 公開済みアプリの最終プロジェクトのバックアップ  
 https://drive.google.com/drive/folders/1AalEIUlXqXUNX-vtXOYqY58FQxr9T9Pq?usp=sharing
@@ -12,7 +12,7 @@ Windows上で開発するなばら、**Android**を選んでください。
 
 　
 
-## フォルダ構成
+# フォルダ構成
 
 * Assets/ARHyakkiYako/D2Model  
   * 妖怪の2D画像
@@ -31,13 +31,14 @@ Windows上で開発するなばら、**Android**を選んでください。
 
 　
 
-## シーン構成
+# シーン構成
 
 ![scenes](https://user-images.githubusercontent.com/83891506/128677907-24a3f41a-8b00-4434-b4e3-94634b2ef8b1.png)
 
-* Logo シーン  
-  * アプリ起動直後に一回だけ表示されるシーン。
-  * Firebase関連のロードを待っています。
+## Logo シーン  
+
+* アプリ起動直後に一回だけ表示されるシーン。
+* Firebase関連のロードを待っています。
 
 ![LogoScene](https://user-images.githubusercontent.com/83891506/128679441-71b0e952-ae29-4ed1-845f-a95c80ba5f55.png)
 

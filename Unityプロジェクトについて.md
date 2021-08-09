@@ -64,3 +64,5 @@ Windows上で開発するなばら、**Android**を選んでください。
 * ARのメインシーン
 * RemoteConfigで設定したルートが近くに存在する場合は、妖怪が生成されます。  
   * RemoteConfigの **RouteBook** という項目にjsonで記述されています。
+![remoteconfig_routebook](https://user-images.githubusercontent.com/83891506/128681468-590a24ae-a86d-414a-bb2d-4a895f627f2c.png)
+

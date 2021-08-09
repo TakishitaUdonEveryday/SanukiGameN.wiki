@@ -55,4 +55,12 @@ Windows上で開発するなばら、**Android**を選んでください。
   * RemoteConfig の **staffroll** という項目でjsonにて記述されています。
 ![remoteconfig_staffroll](https://user-images.githubusercontent.com/83891506/128680521-cd72bf39-0fe0-4544-90c5-aa386d31e921.png)
 
+　
 
+## ARPhantomMarch100 シーン
+
+![PhantomMarch100Scene](https://user-images.githubusercontent.com/83891506/128680893-a72b3340-bf51-4224-bcc7-98070e2f8d88.png)
+
+* ARのメインシーン
+* RemoteConfigで設定したルートが近くに存在する場合は、妖怪が生成されます。  
+  * RemoteConfigの **RouteBook** という項目にjsonで記述されています。

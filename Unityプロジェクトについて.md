@@ -37,19 +37,22 @@ Windows上で開発するなばら、**Android**を選んでください。
 
 ## Logo シーン  
 
+![LogoScene](https://user-images.githubusercontent.com/83891506/128679441-71b0e952-ae29-4ed1-845f-a95c80ba5f55.png)
+
 * アプリ起動直後に一回だけ表示されるシーン。
 * Firebase関連のロードを待っています。
 
-![LogoScene](https://user-images.githubusercontent.com/83891506/128679441-71b0e952-ae29-4ed1-845f-a95c80ba5f55.png)
 
 　
 
 ## Title シーン
 
+![TitleScene](https://user-images.githubusercontent.com/83891506/128679997-6da22fbf-c8ae-425c-ab03-11ae48a5dc8d.png)
+
 * タイトルシーン。
 * スタッフボタンをタップするとスタッフロールが表示されます。
 スタッフロールはFirebase RemoteConfig にて設定していますので、アプリリリース後でも編集が可能です。
-
-![TitleScene](https://user-images.githubusercontent.com/83891506/128679997-6da22fbf-c8ae-425c-ab03-11ae48a5dc8d.png)
+  * RemoteConfig の **staffroll** という項目でjsonにて記述されています。
+![remoteconfig_staffroll](https://user-images.githubusercontent.com/83891506/128680521-cd72bf39-0fe0-4544-90c5-aa386d31e921.png)
 
 

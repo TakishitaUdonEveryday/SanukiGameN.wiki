@@ -14,10 +14,19 @@ Windows上で開発するなばら、**Android**を選んでください。
 
 ## フォルダ構成
 
-* Assets/ARHyakkiYako  
-  * 穴吹コンピュータカレッジ
+* Assets/ARHyakkiYako/D2Model  
+  * 妖怪の2D画像
 
+* Assets/ARHyakkiYako/D3Model
+  * 妖怪の3Dモデル
 
+* Assets/ARHyakkiYako/Resources/HyakiData/HyakiData
+  * 全妖怪の名前、画像、作者名、フレーバーテキスト、身長などを定義したScriptableObject
+
+* Assets/ARHyakkiYako/Script
+  * 穴吹コンピュータカレッジで書かれたソースコード
+
+　
 
 ## シーン構成
 

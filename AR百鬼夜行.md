@@ -9,8 +9,10 @@
 https://play.google.com/store/apps/details?id=com.SanukiGameN.ARPhantomMarch
 
 * iOS
-https://apps.apple.com/jp/app/ar%E7%99%BE%E9%AC%BC%E5%A4%9C%E8%A1%8C/id1573147342
+https://apps.apple.com/jp/app/id1573147342
 
+
+### 資料 
 
 [[Unityプロジェクトについて|Unityプロジェクトについて]]
 

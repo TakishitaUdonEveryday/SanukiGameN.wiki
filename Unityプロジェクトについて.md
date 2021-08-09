@@ -40,5 +40,5 @@ Windows上で開発するなばら、**Android**を選んでください。
 * アプリ起動直後に一回だけ表示されるシーン。
 * Firebase関連のロードを待っています。
 
-![LogoScene](https://user-images.githubusercontent.com/83891506/128679441-71b0e952-ae29-4ed1-845f-a95c80ba5f55.png)
+|![LogoScene](https://user-images.githubusercontent.com/83891506/128679441-71b0e952-ae29-4ed1-845f-a95c80ba5f55.png)|
 

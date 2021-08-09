@@ -40,5 +40,16 @@ Windows上で開発するなばら、**Android**を選んでください。
 * アプリ起動直後に一回だけ表示されるシーン。
 * Firebase関連のロードを待っています。
 
-|![LogoScene](https://user-images.githubusercontent.com/83891506/128679441-71b0e952-ae29-4ed1-845f-a95c80ba5f55.png)|
+![LogoScene](https://user-images.githubusercontent.com/83891506/128679441-71b0e952-ae29-4ed1-845f-a95c80ba5f55.png)
+
+　
+
+## Title シーン
+
+* タイトルシーン。
+* スタッフボタンをタップするとスタッフロールが表示されます。
+スタッフロールはFirebase RemoteConfig にて設定していますので、アプリリリース後でも編集が可能です。
+
+![TitleScene](https://user-images.githubusercontent.com/83891506/128679997-6da22fbf-c8ae-425c-ab03-11ae48a5dc8d.png)
+
 

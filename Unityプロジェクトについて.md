@@ -66,3 +66,7 @@ Windows上で開発するなばら、**Android**を選んでください。
   * RemoteConfigの **RouteBook** という項目にjsonで記述されています。
 ![remoteconfig_routebook](https://user-images.githubusercontent.com/83891506/128681468-590a24ae-a86d-414a-bb2d-4a895f627f2c.png)
 
+* 妖怪図鑑は **ZukanUI** プレハブにて作成されています。
+![zukan_prefab](https://user-images.githubusercontent.com/83891506/128682247-404ed8bf-4613-498b-9ac5-7f85425aaf36.png)
+
+----
